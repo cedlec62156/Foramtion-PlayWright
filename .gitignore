@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# IDE metadata and local database files
+.idea/
+.DS_Store
+*.db
+*.db-shm
+*.db-wal
